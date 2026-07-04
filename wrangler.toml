@@ -1,0 +1,14 @@
+name = "classroom"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+# دیتابیس D1 برای ذخیره پیام‌ها، کلاس‌ها و کاربران آنلاین
+[[d1_databases]]
+binding = "DB"
+database_name = "classroom-db"
+database_id = "YOUR_DATABASE_ID_HERE"
+
+# KV Namespace برای فایل‌ها و تخته سفید
+[[kv_namespaces]]
+binding = "FILES_KV"
+id = "YOUR_KV_ID_HERE"
